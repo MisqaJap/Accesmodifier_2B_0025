@@ -10,6 +10,6 @@ public class Main {
         System.out.println(p.getStok());
         p.setHarga(10000.0);
         p.setStok(150);
-        System.out.println(p.getNama()+p.getHarga()+p.getStok());
+        System.out.println("Nama : " + p.getNama() + " Harga : " + p.getHarga() + " Stok : " + p.getStok());
     }
 }
