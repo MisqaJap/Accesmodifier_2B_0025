@@ -33,6 +33,13 @@ public void setStok(int stok) {
     this.stok = stok;
 }
 
+public void kurangiStok(int jumlah) {
+    if(jumlah > stok) {
+        System.out.println("Melebihi stok");
+    } else {
+        stok = stok - jumlah;
+    }
+}
 public void tampilkanInfo(){
     System.out.println("Produk: " + nama);
     System.out.println("Harga: " + harga);
